@@ -1,0 +1,18 @@
+# --- Private / not for GitHub ---
+lcr_data/
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.bmp
+*.png
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- editor / OS ---
+.DS_Store
+Thumbs.db
+.vscode/

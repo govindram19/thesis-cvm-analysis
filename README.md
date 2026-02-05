@@ -1,0 +1,1 @@
+Master’s thesis work: Predicting Human Growth from Cervical Vertebrae Maturation (CVM) using Deep Learning
