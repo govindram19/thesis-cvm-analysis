@@ -5,7 +5,6 @@ lcr_data/
 *.jpg
 *.jpeg
 *.bmp
-*.png
 
 # --- Python ---
 __pycache__/
